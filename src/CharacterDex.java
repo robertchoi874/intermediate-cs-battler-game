@@ -13,28 +13,7 @@ public class CharacterDex {
                     " / '  ",
                     "c_/   " // from ms.feng
             },
-            new String[] { 
-"|\\     o    __/\\  o",
-"|-\\ o     _/    \\__",  
-"|--\\_____/      . .\\",
-"|--         ))) ⌄⌄⌄ /",
-"|-- _____       ^^^/",
-"|--/     \\__   /¯¯¯",
-"|-/  o      \\_/",
-"|/      o"    
 
-            }, // water_fish
-
-            new String[] {
-"        /\\",
-"    /\\_/  \\-|",
-" /\\’  - ‘   /\\",
-" /,  o  o -  ,\\",
-"[   -   *  '  ]", 
-" \\;   .  ,  ;/",
-"  (_________)"
-
-            } // fire spirit
         }; 
 
     public static void main(String[] args) {
