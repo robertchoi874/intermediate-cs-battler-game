@@ -15,7 +15,29 @@ public class CharacterDex {
             },
             new String[] { "\\ '.           .'/",
                     " \\  \\ .---. .-' /  ", " "
-            } // pokemon eevee - joan stark https://asciiart.website/art/6659 
+            }, // pokemon eevee - joan stark https://asciiart.website/art/6659 
+                     new String[] { 
+"|\\     o    __/\\  o",
+"|-\\ o     _/    \\__",  
+"|--\\_____/      . .\\",
+"|--         ))) ⌄⌄⌄ /",
+"|-- _____       ^^^/",
+"|--/     \\__   /¯¯¯",
+"|-/  o      \\_/",
+"|/      o"    
+
+            }, // water_fish
+
+            new String[] {
+"        /\\",
+"    /\\_/  \\-|",
+" /\\’  - ‘   /\\",
+" /,  o  o -  ,\\",
+"[   -   *  '  ]", 
+" \\;   .  ,  ;/",
+"  (_________)"
+
+            } // fire spirit   
     };
 
     public static void main(String[] args) {
